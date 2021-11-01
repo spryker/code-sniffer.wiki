@@ -6,11 +6,9 @@
 - PSR2.Files.ClosingTag.NotAllowed instead of Zend.Files.ClosingTag
 - SlevomatCodingStandard.ControlStructures.AssignmentInCondition instead of own 
 - SlevomatCodingStandard.ControlStructures.LanguageConstructWithParentheses
-- SlevomatCodingStandard.ControlStructures.RequireNullCoalesceOperator
 - SlevomatCodingStandard.Namespaces.FullyQualifiedClassNameInAnnotation
 - SlevomatCodingStandard.Namespaces.NamespaceDeclaration
 - SlevomatCodingStandard.PHP.UselessParentheses
-- SlevomatCodingStandard.Types.EmptyLinesAroundTypeBraces
 
 ### Excluded rules
 
